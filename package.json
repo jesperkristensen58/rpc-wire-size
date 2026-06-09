@@ -1,0 +1,24 @@
+{
+  "name": "rpc-wire-size",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Measure what JSON-RPC actually costs on the wire — companion code for Episode 3 of The Complete Guide to RPC for Web3 Developers.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "measure": "node wire-size/measure.js"
+  },
+  "keywords": [
+    "json-rpc",
+    "rpc",
+    "ethereum",
+    "web3",
+    "grpc",
+    "gzip",
+    "wire-format",
+    "tutorial"
+  ],
+  "author": "Jesper Kristensen (https://www.youtube.com/@cryptojesperk)",
+  "license": "MIT"
+}
