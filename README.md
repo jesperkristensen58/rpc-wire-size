@@ -1,6 +1,6 @@
 # RPC Wire Size — what JSON-RPC actually costs on the wire
 
-Companion code for **Episode 3** of *The Complete Guide to RPC for Web3 Developers* — a 6-part deep dive into the RPC layer every dApp, wallet, and indexer uses to talk to a blockchain.
+Companion code for **Episode 3** of *Understanding RPC* — a 6-part deep dive into the RPC layer every dApp, wallet, and indexer uses to talk to a blockchain.
 
 This is the little measurement script from the video. It takes one realistic Ethereum block payload, shapes it as **verbose REST-style JSON** and as **compact JSON-RPC**, and measures what each actually costs:
 
@@ -9,9 +9,8 @@ This is the little measurement script from the video. It takes one realistic Eth
 - **`JSON.parse` cost** — and what that adds up to at provider / indexer scale
 
 ▶️ **Watch the video:** [The Complete Guide to RPC for Web3 Developers (Ep. 3)](https://youtu.be/ylTSxxGgPPk)
-🎙️ **Full series:** [@cryptojesperk on YouTube](https://www.youtube.com/@cryptojesperk)
 
-🚀 **The future of RPC:** **[direct.dev](https://direct.dev)** — RPC, reimagined. A leap, not a step.
+🎙️ **Full series:** [Understanding RPC playlist](https://www.youtube.com/playlist?list=PL66mrrQHvPpELl18nsUK3pt3Osqu47cZP)
 
 ---
 
@@ -56,6 +55,23 @@ wire-size/
   payloads.js   one synthetic Ethereum block, shaped two ways (verbose REST vs compact JSON-RPC)
   measure.js    raw + gzip sizes, JSON.parse timing, the cited Protobuf line
 ```
+
+## The series
+
+**Understanding RPC** is a 6-episode series: [watch the playlist](https://www.youtube.com/playlist?list=PL66mrrQHvPpELl18nsUK3pt3Osqu47cZP).
+
+| Episode | Video | Code |
+|---|---|---|
+| 1. What RPC is, and where it came from | [Watch](https://youtu.be/ZBOSUE9a5hI) | — |
+| 2. Build your own JSON-RPC server | [Watch](https://youtu.be/_eIXiZ4Ian4) | [build-your-own-rpc](https://github.com/jesperkristensen58/build-your-own-rpc) |
+| **3. JSON-RPC vs gRPC vs REST vs WebSocket** | [Watch](https://youtu.be/ylTSxxGgPPk) | this repo |
+| 4. Talk to Ethereum mainnet by hand | [Watch](https://youtu.be/eKruNL0CofA) | [eth-rpc-by-hand](https://github.com/jesperkristensen58/eth-rpc-by-hand) |
+| 5. Why is your RPC call slow? | [Watch](https://youtu.be/2jphOlLZnNE) | [rpc-call-anatomy](https://github.com/jesperkristensen58/rpc-call-anatomy) |
+| 6. Where a whole page's time goes (the finale) | Coming soon | — |
+
+Made by [Jesper Kristensen](https://www.youtube.com/@cryptojesperk), a founder of [Direct](https://direct.dev).
+
+---
 
 ## License
 

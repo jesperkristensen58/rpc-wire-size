@@ -9,8 +9,8 @@
 //   - The two JSON rows are MEASURED, live, and reproducible. Re-run and you'll get the
 //     same numbers (synthetic deterministic payload).
 //   - The Protobuf row is an ESTIMATE, clearly labeled. We do NOT implement Protobuf here
-//     (it deserves its own deep-dive). It's shown only to indicate the direction; the
-//     rigorous, real measurement is for a later episode on binary wire formats.
+//     (it deserves its own deep-dive, outside this series). It's shown only to indicate
+//     the direction; measure it on your own data before relying on it.
 
 import { gzipSync } from 'node:zlib';
 import { jsonRpcResponse, restStyleResponse, TX_COUNT } from './payloads.js';
@@ -42,7 +42,7 @@ const rpcParse = parseMsPerCall(jsonRpcResponse);
 // --- Protobuf: ESTIMATE ONLY (not measured here) -----------------------------------
 // Assumed ratio: binary omits field names entirely and packs numbers as bytes, so it
 // lands well under even gzipped JSON. We show ~0.3x of the compact RAW JSON as a rough
-// marker and label it loudly. The exact figure is measured for real in a later episode.
+// marker and label it loudly. The exact figure depends on your data.
 const PROTOBUF_RATIO = 0.3;
 const protobufEstimate = Math.round((rpc.raw * PROTOBUF_RATIO) / 50) * 50;
 
@@ -72,5 +72,5 @@ console.log('     hashes/signatures/bloom, identical in both, and incompressible
 console.log('     are a smaller slice than people expect — but gzip still shrinks them well.');
 console.log(`   - Protobuf row is an ESTIMATE (~${Math.round(PROTOBUF_RATIO * 100)}% of raw JSON) shown for direction only.`);
 console.log('     It beats even gzipped JSON for structural reasons (no field names, numbers');
-console.log('     stored as bytes). We build and measure it for real in a later episode.');
+console.log('     stored as bytes). Measure it on your own data to get a real figure.');
 console.log('');
