@@ -47,7 +47,7 @@ The payload is synthetic but **deterministic** (so your numbers match) and **hig
 ## What's measured vs. cited
 
 - **The two JSON rows are real** — raw + gzipped sizes and parse timing, reproducible on your machine.
-- **The Protobuf row is a clearly-labeled estimate**, not a benchmark. Implementing a binary format honestly is its own deep-dive (a later episode); it's here only to show the direction.
+- **The Protobuf row is a clearly-labeled estimate**, not a benchmark. Implementing a binary format honestly is its own deep-dive, outside this series; it's here only to show the direction.
 
 ## Files
 
