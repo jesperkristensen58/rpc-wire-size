@@ -1,6 +1,6 @@
 # RPC Wire Size — what JSON-RPC actually costs on the wire
 
-Companion code for **Episode 3** of *The Complete Guide to RPC for Web3 Developers* — a 12-part deep dive into the RPC layer every dApp, wallet, and indexer uses to talk to a blockchain.
+Companion code for **Episode 3** of *The Complete Guide to RPC for Web3 Developers* — a 6-part deep dive into the RPC layer every dApp, wallet, and indexer uses to talk to a blockchain.
 
 This is the little measurement script from the video. It takes one realistic Ethereum block payload, shapes it as **verbose REST-style JSON** and as **compact JSON-RPC**, and measures what each actually costs:
 
